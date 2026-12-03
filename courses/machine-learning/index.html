@@ -101,7 +101,14 @@
         <h2 id="types-machine-learning">Types of Machine Learning</h2>
 
         <p>
-            Supervised/Unsupervised...
+            Machine learning breaks into two major blocks, the first is <strong>supervised</strong> learning. In supervised learning the idea is that you will directly learn
+            the model from input/output pairs. Thus, in supervised learning, we know what the outputs are supposed to be, and we are simply learning the best map (under
+            some criteria, the choice of which will be an important element of this course) from the input data onto the output data. The \(N\) input/output pairs can be written as a set,
+            \(\mathcal{D} = \{(x_i,y_i)\}_{i=1}^N\), where \(x_i \in \mathbb{R}^D\) is the input (and will in general be a <em>vector</em>), while \(y_i\) is the output. \(\mathcal{D}\) will be called the 
+            training set and \(N\) is the number of samples. Frequently, the input are vectors of numbers (they do not <em>have</em> to be numbers, for instance you may want to learn
+            relationships between words, in which case the data will not contain numerical values!). The inputs go by several different common names, <strong>covariates, features, attributes</strong>
+            and which name is used is frequently situationally dependent. Since \(x_i\) is often a \(D\)-dimensional numerical valued vector, we may stack each vector into columns of a matrix \(X \in \mathbb{R}^{N \times D}\)
+            where \(X\) is called the <strong>design matrix</strong>. 
         </p>
 
         <p>
