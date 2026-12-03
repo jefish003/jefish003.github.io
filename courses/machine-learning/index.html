@@ -101,38 +101,35 @@
         <h2 id="types-machine-learning">Types of Machine Learning</h2>
 
         <p>
-            Machine learning breaks into two major blocks, the first is <strong>supervised</strong> learning. In supervised learning the idea is that you will directly learn
+            Machine learning breaks into three major blocks, the first is <strong>supervised</strong> learning. In supervised learning the idea is that you will directly learn
             the model from input/output pairs. Thus, in supervised learning, we know what the outputs are supposed to be, and we are simply learning the best map (under
             some criteria, the choice of which will be an important element of this course) from the input data onto the output data. The \(N\) input/output pairs can be written as a set,
             \(\mathcal{D} = \{(x_i,y_i)\}_{i=1}^N\), where \(x_i \in \mathbb{R}^D\) is the input (and will in general be a <em>vector</em>), while \(y_i\) is the output. \(\mathcal{D}\) will be called the 
             training set and \(N\) is the number of samples. Frequently, the input are vectors of numbers (they do not <em>have</em> to be numbers, for instance you may want to learn
             relationships between words, in which case the data will not contain numerical values!). The inputs go by several different common names, <strong>covariates, features, attributes</strong>
-            and which name is used is frequently situationally dependent. Since \(x_i\) is often a \(D\)-dimensional numerical valued vector, we may stack each vector into columns of a matrix \(X \in \mathbb{R}^{N \times D}\)
+            and which name is used is frequently situationally dependent. The output variables generally are called the <strong>response variable</strong> and in most cases is either
+            <strong>categorical</strong>, (e.g. man or woman which is unordered or <strong>nominal</strong>, another example of a categorical is letter grades in a course which has a proper ordering
+            and is called <strong>ordinal</strong> data) or the output \(y_i\) may be a real valued scalar. When \(y\) is categorical the supervised problem we are trying to solve is called
+            <strong>classification</strong> or <strong>pattern recognition</strong>, and for the scalar real valued output, the problem is called <strong>regression</strong>.
+            Since \(x_i\) is often a \(D\)-dimensional numerical valued vector, we may stack each vector into columns of a matrix \(X \in \mathbb{R}^{N \times D}\)
             where \(X\) is called the <strong>design matrix</strong>. 
         </p>
 
         <p>
-            If you want the fast version, below is a short video introducing limits.
+            The second major block is called <strong>unsupervised</strong> learning. In this case we no longer have input/output pairs, we <em>only</em> have the inputs, \(\mathcal{D} = \{x_i\}_{i = 1}^N\).
+            Our goal in this case is to find the interesting patterns, structure or groupings in the data, rather than prediction, which was the primary use case of the supervised learning branch.
+            The third major block is known as <strong>reinforcement learning</strong>. In reinforcement learning, the machine is given rewards/punishments to achieve some goals, thus giving the
+            machine a signal on how to improve itself. 
         </p>
 
-        <!-- Embedded YouTube Video -->
-        <div class="video-container">
-            <iframe 
-                src="https://www.youtube.com/embed/"
-                title="Types of Machine Learning"
-                frameborder="0"
-                allowfullscreen>
-            </iframe>
-        </div>
-
-      
     </section>   
 
      <section class="section">
         <h2 id="classification">Classification</h2>
 
         <p>
-            Type of supervised learning...
+            In classification our goal is to learn the map which takes the inputs \(x\) to the outputs \(y\), when \(y \in \{1,2,...,C\}\), that is when the output \(y\) can be 
+            partitioned into a set of classes (hence the name classification). 
         </p>
 
         <p>
