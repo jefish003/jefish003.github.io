@@ -112,7 +112,8 @@
             and is called <strong>ordinal</strong> data) or the output \(y_i\) may be a real valued scalar. When \(y\) is categorical the supervised problem we are trying to solve is called
             <strong>classification</strong> or <strong>pattern recognition</strong>, and for the scalar real valued output, the problem is called <strong>regression</strong>.
             Since \(x_i\) is often a \(D\)-dimensional numerical valued vector, we may stack each vector into columns of a matrix \(X \in \mathbb{R}^{N \times D}\)
-            where \(X\) is called the <strong>design matrix</strong>. 
+            where \(X\) is called the <strong>design matrix</strong>. For these types of predictive methods we will often be interested in their ability to <strong>generalize</strong>, 
+            that is to perform well in the presence of future data that has not been included in training the model. 
         </p>
 
         <p>
@@ -129,23 +130,12 @@
 
         <p>
             In classification our goal is to learn the map which takes the inputs \(x\) to the outputs \(y\), when \(y \in \{1,2,...,C\}\), that is when the output \(y\) can be 
-            partitioned into a set of classes (hence the name classification). 
+            partitioned into a set of classes (hence the name classification). If there are 2 classes (that is \(C=2\)) this situation is called <strong>binary classification</strong>.
+            For \(C>2\) we use the term <strong>multiclass classification</strong>, and in the situation where some data can fall into multiple categories (a person may be both smart and
+            fast for example) we call <strong>multi-label classification</strong>. In general, we can view this as a function approximation, we assume there exists some \(f(x)\) that 
+            maps the inputs \(x\) to the outputs \(y\) via \(y = f(x)\). Since our learned model in general will not be perfect our predicted outputs \(\hat{y} = \hat{f}(x)\), where the
+            hat symbol over the top signifies this is the approximated (estimated) output via the approximated (estimated) function. We will see examples of classification later in the course. 
         </p>
-
-        <p>
-            If you want the fast version, below is a short video introducing limits.
-        </p>
-
-        <!-- Embedded YouTube Video -->
-        <div class="video-container">
-            <iframe 
-                src="https://www.youtube.com/embed/"
-                title="Classification"
-                frameborder="0"
-                allowfullscreen>
-            </iframe>
-        </div>
-
       
     </section>   
 
@@ -153,7 +143,7 @@
         <h2 id="probabilistic-predictions">Probabilistic Predictions</h2>
 
         <p>
-            Probabilistic predictions... 
+            As noted above in the classification section, we will find that 
         </p>
 
         <p>
