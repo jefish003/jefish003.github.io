@@ -167,9 +167,9 @@ window.MathJax = {
             \(p(0|x,\mathcal{D})\), since we can recover \(p(1|x,\mathcal{D})\) from the fact that \(p(1,x,\mathcal{D}) = 1 -p(0|x,\mathcal{D})\)
             since the probability must always sum to \(1\). Notice here that we assign a <em>probability</em> to each particular output, and
             for this case (now assuming \(C\) classes rather than binary) our model will select the output which has the highest assigned probability,
-            $$ \operatorname*{argmax}_{x} f(x) $$
             \[\hat{y} = \hat{f}(x) = \argmax \limits_{c=0}^C p(y = c|x,\mathcal{D}),\]
-            where the \(\argmax\) here means to find the index \(c\) which maximizes the probability \(p(y = c|x,\mathcal{D})\). 
+            where the \(\argmax\) here means to find the index \(c\) which maximizes the probability \(p(y = c|x,\mathcal{D})\). This is known as 
+            the maximum a posteriori (<strong>MAP</strong>) estimate. 
         </p>
 
         <!-- Embedded YouTube Video -->
@@ -181,7 +181,10 @@ window.MathJax = {
                 allowfullscreen>
             </iframe>
         </div>
-
+<p>Separately, it may also be useful for us to use probability theory to help us with another problem, namely how confident we are in 
+our model. We may use probability theory to help us estimate this uncertainty (under some assumed conditions of course). If we have
+low certainty in our model, it may be better to not return anything at all, this may be an indication that our model is poor, 
+or that the data is too noisy to make an accurate forecast.</p>
       
     </section>   
     
@@ -189,22 +192,13 @@ window.MathJax = {
         <h2 id="regression">Regression</h2>
 
         <p>
-            Introduction to regression...
+            The only real difference between <strong>regression</strong> and classification is that regression has output variables \(y,\)
+            that are continuous (generally real valued, like \(e,\pi, \frac{2}{3}\) etc. ) rather than discrete (like \(0\) and \(1\)). That
+            means we have \(x_i, y_i \in \mathbb{R}\). Many problems can be pitched as this type of problem, for instance you might wish
+            to predict NVIDIA's stock price for tomorrow based on today's stock prices, or predict the pressure of a gas based on it's
+            volume and temperature, or predict the amount of rain we will have today based on the relevant atmospheric conditions. We will
+            go into greater detail on these topics as the course progresses. 
         </p>
-
-        <p>
-            If you want the fast version, below is a short video introducing limits.
-        </p>
-
-        <!-- Embedded YouTube Video -->
-        <div class="video-container">
-            <iframe 
-                src="https://www.youtube.com/embed/"
-                title="Regression"
-                frameborder="0"
-                allowfullscreen>
-            </iframe>
-        </div>
 
       
     </section>   
