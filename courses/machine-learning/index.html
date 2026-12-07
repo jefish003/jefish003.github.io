@@ -158,6 +158,7 @@
             \(p(0|x,\mathcal{D})\), since we can recover \(p(1|x,\mathcal{D})\) from the fact that \(p(1,x,\mathcal{D}) = 1 -p(0|x,\mathcal{D})\)
             since the probability must always sum to \(1\). Notice here that we assign a <em>probability</em> to each particular output, and
             for this case (now assuming \(C\) classes rather than binary) our model will select the output which has the highest assigned probability,
+            $$ \operatorname*{argmax}_{x} f(x) $$
             \[\hat{y} = \hat{f}(x) = \argmax \limits_{c=0}^C p(y = c|x,\mathcal{D}),\]
             where the \(\argmax\) here means to find the index \(c\) which maximizes the probability \(p(y = c|x,\mathcal{D})\). 
         </p>
