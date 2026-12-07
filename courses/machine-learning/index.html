@@ -143,11 +143,23 @@
         <h2 id="probabilistic-predictions">Probabilistic Predictions</h2>
 
         <p>
-            As noted above in the classification section, we will find that 
+            As noted above in the classification section, we will find that we need to perform <strong>estimation</strong>, and our estimates
+            will not be perfect (we don't have an infinite amount of data after all, and additionally we will have to make design decisions
+            which will only allow us to choose particular types of models). Thus, it will be useful for us to pull in some ideas from 
+            probability theory, not only to help us select the best model from our design, but also in various circumstances to allow us
+            to classify our uncertainty in the selected model.  An example of this can be drawn from the binary classification problem.
         </p>
 
         <p>
-            If you want the fast version, below is a short video introducing limits.
+            We wish to find the model that separates our data into two labels or classes, for simplicity we will assume those class labels
+            are \(0\) and \(1\). Then given our input training set \(\mathcal{D}\) we will determine the probability \(p(y|x,\mathcal{D})\),
+            where this will be read as the probability of finding the output \(y\) given (or conditioned on the fact that)
+            we have the <em>test</em> input data \(x\) and the training set \(\mathcal{D}\). In the binary classification case, we only will need to find
+            \(p(0|x,\mathcal{D})\), since we can recover \(p(1|x,\mathcal{D})\) from the fact that \(p(1,x,\mathcal{D}) = 1 -p(0|x,\mathcal{D})\)
+            since the probability must always sum to \(1\). Notice here that we assign a <em>probability</em> to each particular output, and
+            for this case (now assuming \(C\) classes rather than binary) our model will select the output which has the highest assigned probability,
+            \[\hat{y} = \hat{f}(x) = \argmax \limits_{c=0}^C p(y = c|x,\mathcal{D}),\]
+            where the \(\argmax\) here means to find the index \(c\) which maximizes the probability \(p(y = c|x,\mathcal{D})\). 
         </p>
 
         <!-- Embedded YouTube Video -->
