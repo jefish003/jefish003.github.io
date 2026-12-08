@@ -124,7 +124,15 @@ window.MathJax = {
             where \(X\) is called the <strong>design matrix</strong>. For these types of predictive methods we will often be interested in their ability to <strong>generalize</strong>, 
             that is to perform well in the presence of future data that has not been included in training the model. 
         </p>
-
+        <!-- Embedded YouTube Video -->
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/"
+                title="Machine Learning Overview"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+        </div>
         <p>
             The second major block is called <strong>unsupervised</strong> learning. In this case we no longer have input/output pairs, we <em>only</em> have the inputs, \(\mathcal{D} = \{x_i\}_{i = 1}^N\).
             Our goal in this case is to find the interesting patterns, structure or groupings in the data, rather than prediction, which was the primary use case of the supervised learning branch.
@@ -172,15 +180,7 @@ window.MathJax = {
             the maximum a posteriori (<strong>MAP</strong>) estimate. 
         </p>
 
-        <!-- Embedded YouTube Video -->
-        <div class="video-container">
-            <iframe 
-                src="https://www.youtube.com/embed/"
-                title="Probabilistic Predictions"
-                frameborder="0"
-                allowfullscreen>
-            </iframe>
-        </div>
+
 <p>Separately, it may also be useful for us to use probability theory to help us with another problem, namely how confident we are in 
 our model. We may use probability theory to help us estimate this uncertainty (under some assumed conditions of course). If we have
 low certainty in our model, it may be better to not return anything at all, this may be an indication that our model is poor, 
